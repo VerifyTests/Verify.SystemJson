@@ -9,7 +9,7 @@
     <PackageVersion Include="Polyfill" Version="12.0.0" />
     <PackageVersion Include="ProjectDefaults" Version="1.0.194" />
     <PackageVersion Include="Sbom" Version="1.0.0" />
-    <PackageVersion Include="System.Text.Json" Version="11.0.0" />
+    <PackageVersion Include="System.Text.Json" Version="11.0.1" />
     <PackageVersion Include="Verify" Version="33.9.0" />
     <PackageVersion Include="NUnit" Version="5.0.0" />
     <PackageVersion Include="Verify.NUnit" Version="33.9.0" />
